@@ -2,7 +2,7 @@
 
 ![IB DP](https://img.shields.io/badge/IB%20DP-SL%20%26%20HL-0b5394)
 ![Subjects](https://img.shields.io/badge/subjects-6-2ea44f)
-![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 A Claude skill for IB STEM subjects (Physics, Chemistry, Biology, Computer Science, Math, ESS) that generates visual explanations for exam questions. The skill tells Claude to always build a diagram, graph, or animation before giving any written explanation.
 
